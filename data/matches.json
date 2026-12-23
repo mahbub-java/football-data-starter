@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T23:20:19.750039+00:00",
+  "updatedAt": "2026-12-23T03:25:43.252480+00:00",
   "source": "football-data.org",
   "rateLimit": {
     "remainingThisMinute": "9"
   },
-  "count": 53,
+  "count": 51,
   "important": [
     {
       "id": 560709,
@@ -47,7 +47,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560710,
@@ -90,7 +90,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560707,
@@ -133,7 +133,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560706,
@@ -176,7 +176,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560703,
@@ -219,7 +219,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560704,
@@ -262,7 +262,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560719,
@@ -305,7 +305,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 560720,
@@ -348,7 +348,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T01:32:01Z"
     },
     {
       "id": 560712,
@@ -391,7 +391,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560717,
@@ -434,7 +434,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     }
   ],
   "matches": [
@@ -479,7 +479,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560710,
@@ -522,7 +522,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560707,
@@ -565,7 +565,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560706,
@@ -608,7 +608,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560703,
@@ -651,7 +651,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560704,
@@ -694,7 +694,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560719,
@@ -737,7 +737,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 560720,
@@ -780,7 +780,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T01:32:01Z"
     },
     {
       "id": 560712,
@@ -823,7 +823,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560717,
@@ -866,7 +866,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560718,
@@ -909,7 +909,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560714,
@@ -952,7 +952,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560702,
@@ -995,7 +995,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560708,
@@ -1038,50 +1038,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-22T00:20:29Z"
-    },
-    {
-      "id": 560705,
-      "competition": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "injuryTime": null,
-      "stage": "REGULAR_SEASON",
-      "matchday": 17,
-      "home": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "Everton",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "away": {
-        "id": 71,
-        "name": "Sunderland AFC",
-        "shortName": "Sunderland",
-        "tla": "SUN",
-        "crest": "https://crests.football-data.org/71.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "priority": 710,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560711,
@@ -1124,7 +1081,50 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
+    },
+    {
+      "id": 560705,
+      "competition": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "injuryTime": null,
+      "stage": "REGULAR_SEASON",
+      "matchday": 17,
+      "home": {
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "away": {
+        "id": 71,
+        "name": "Sunderland AFC",
+        "shortName": "Sunderland",
+        "tla": "SUN",
+        "crest": "https://crests.football-data.org/71.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "priority": 710,
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560716,
@@ -1167,50 +1167,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-22T00:20:29Z"
-    },
-    {
-      "id": 560713,
-      "competition": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "injuryTime": null,
-      "stage": "REGULAR_SEASON",
-      "matchday": 18,
-      "home": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "shortName": "Coventry City",
-        "tla": "COV",
-        "crest": "https://crests.football-data.org/1076.png"
-      },
-      "away": {
-        "id": 402,
-        "name": "Brentford FC",
-        "shortName": "Brentford",
-        "tla": "BRE",
-        "crest": "https://crests.football-data.org/402.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "priority": 710,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 560715,
@@ -1253,7 +1210,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 560721,
@@ -1296,7 +1253,50 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:29Z"
+    },
+    {
+      "id": 560713,
+      "competition": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "injuryTime": null,
+      "stage": "REGULAR_SEASON",
+      "matchday": 18,
+      "home": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "shortName": "Coventry City",
+        "tla": "COV",
+        "crest": "https://crests.football-data.org/1076.png"
+      },
+      "away": {
+        "id": 402,
+        "name": "Brentford FC",
+        "shortName": "Brentford",
+        "tla": "BRE",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "priority": 710,
+      "lastUpdated": "2026-12-23T00:20:29Z"
     },
     {
       "id": 567395,
@@ -1339,7 +1339,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:28Z"
     },
     {
       "id": 567399,
@@ -1382,7 +1382,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 567398,
@@ -1425,7 +1425,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 567394,
@@ -1468,7 +1468,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-22T01:32:00Z"
+      "lastUpdated": "2026-12-23T00:20:28Z"
     },
     {
       "id": 567393,
@@ -1511,7 +1511,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 567397,
@@ -1554,7 +1554,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T01:32:01Z"
     },
     {
       "id": 567400,
@@ -1597,7 +1597,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-22T00:20:29Z"
+      "lastUpdated": "2026-12-23T00:20:28Z"
     },
     {
       "id": 562026,
@@ -1684,49 +1684,6 @@
       },
       "priority": 630,
       "lastUpdated": "2026-12-20T01:32:00Z"
-    },
-    {
-      "id": 562034,
-      "competition": {
-        "id": 2016,
-        "code": "ELC",
-        "name": "Championship",
-        "emblem": "https://crests.football-data.org/ELC.png"
-      },
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "injuryTime": null,
-      "stage": "REGULAR_SEASON",
-      "matchday": 23,
-      "home": {
-        "id": 1126,
-        "name": "Lincoln City FC",
-        "shortName": "Lincoln City",
-        "tla": "LIN",
-        "crest": "https://crests.football-data.org/1126.png"
-      },
-      "away": {
-        "id": 74,
-        "name": "West Bromwich Albion FC",
-        "shortName": "West Brom",
-        "tla": "WBA",
-        "crest": "https://crests.football-data.org/74.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "priority": 630,
-      "lastUpdated": "2026-12-20T01:32:01Z"
     },
     {
       "id": 562030,
@@ -1901,7 +1858,7 @@
       "lastUpdated": "2026-12-20T01:32:01Z"
     },
     {
-      "id": 562029,
+      "id": 562034,
       "competition": {
         "id": 2016,
         "code": "ELC",
@@ -1915,18 +1872,18 @@
       "stage": "REGULAR_SEASON",
       "matchday": 23,
       "home": {
-        "id": 563,
-        "name": "West Ham United FC",
-        "shortName": "West Ham",
-        "tla": "WHU",
-        "crest": "https://crests.football-data.org/563.png"
+        "id": 1126,
+        "name": "Lincoln City FC",
+        "shortName": "Lincoln City",
+        "tla": "LIN",
+        "crest": "https://crests.football-data.org/1126.png"
       },
       "away": {
-        "id": 68,
-        "name": "Norwich City FC",
-        "shortName": "Norwich",
-        "tla": "NOR",
-        "crest": "https://crests.football-data.org/68.png"
+        "id": 74,
+        "name": "West Bromwich Albion FC",
+        "shortName": "West Brom",
+        "tla": "WBA",
+        "crest": "https://crests.football-data.org/74.png"
       },
       "score": {
         "winner": null,
@@ -2116,6 +2073,49 @@
       "lastUpdated": "2026-12-20T01:32:01Z"
     },
     {
+      "id": 562029,
+      "competition": {
+        "id": 2016,
+        "code": "ELC",
+        "name": "Championship",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "injuryTime": null,
+      "stage": "REGULAR_SEASON",
+      "matchday": 23,
+      "home": {
+        "id": 563,
+        "name": "West Ham United FC",
+        "shortName": "West Ham",
+        "tla": "WHU",
+        "crest": "https://crests.football-data.org/563.png"
+      },
+      "away": {
+        "id": 68,
+        "name": "Norwich City FC",
+        "shortName": "Norwich",
+        "tla": "NOR",
+        "crest": "https://crests.football-data.org/68.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "priority": 630,
+      "lastUpdated": "2026-12-20T01:32:01Z"
+    },
+    {
       "id": 562044,
       "competition": {
         "id": 2016,
@@ -2156,7 +2156,7 @@
         }
       },
       "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 562040,
@@ -2199,7 +2199,7 @@
         }
       },
       "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 562046,
@@ -2242,7 +2242,7 @@
         }
       },
       "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 562042,
@@ -2285,7 +2285,7 @@
         }
       },
       "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 562038,
@@ -2328,7 +2328,7 @@
         }
       },
       "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 562048,
@@ -2371,50 +2371,7 @@
         }
       },
       "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
-    },
-    {
-      "id": 562039,
-      "competition": {
-        "id": 2016,
-        "code": "ELC",
-        "name": "Championship",
-        "emblem": "https://crests.football-data.org/ELC.png"
-      },
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "injuryTime": null,
-      "stage": "REGULAR_SEASON",
-      "matchday": 24,
-      "home": {
-        "id": 72,
-        "name": "Swansea City AFC",
-        "shortName": "Swansea",
-        "tla": "SWA",
-        "crest": "https://crests.football-data.org/72.png"
-      },
-      "away": {
-        "id": 69,
-        "name": "Queens Park Rangers FC",
-        "shortName": "QPR",
-        "tla": "QPR",
-        "crest": "https://crests.football-data.org/69.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 562037,
@@ -2457,7 +2414,7 @@
         }
       },
       "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 562047,
@@ -2500,7 +2457,7 @@
         }
       },
       "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 562043,
@@ -2543,7 +2500,50 @@
         }
       },
       "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
+      "lastUpdated": "2026-12-23T01:32:00Z"
+    },
+    {
+      "id": 562039,
+      "competition": {
+        "id": 2016,
+        "code": "ELC",
+        "name": "Championship",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "utcDate": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "injuryTime": null,
+      "stage": "REGULAR_SEASON",
+      "matchday": 24,
+      "home": {
+        "id": 72,
+        "name": "Swansea City AFC",
+        "shortName": "Swansea",
+        "tla": "SWA",
+        "crest": "https://crests.football-data.org/72.png"
+      },
+      "away": {
+        "id": 69,
+        "name": "Queens Park Rangers FC",
+        "shortName": "QPR",
+        "tla": "QPR",
+        "crest": "https://crests.football-data.org/69.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "priority": 630,
+      "lastUpdated": "2026-12-23T01:32:00Z"
     },
     {
       "id": 562045,
@@ -2586,7 +2586,7 @@
         }
       },
       "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
+      "lastUpdated": "2026-12-23T01:32:01Z"
     },
     {
       "id": 562041,
@@ -2629,93 +2629,7 @@
         }
       },
       "priority": 630,
-      "lastUpdated": "2026-12-15T13:15:19Z"
-    },
-    {
-      "id": 567384,
-      "competition": {
-        "id": 2017,
-        "code": "PPL",
-        "name": "Primeira Liga",
-        "emblem": "https://crests.football-data.org/PPL.png"
-      },
-      "utcDate": "2026-12-22T18:45:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "injuryTime": null,
-      "stage": "REGULAR_SEASON",
-      "matchday": 15,
-      "home": {
-        "id": 5613,
-        "name": "Sporting Clube de Braga",
-        "shortName": "Braga",
-        "tla": "SCB",
-        "crest": "https://crests.football-data.org/5613.png"
-      },
-      "away": {
-        "id": 5527,
-        "name": "Académico de Viseu FC",
-        "shortName": "Acad. Viseu",
-        "tla": "ACV",
-        "crest": "https://crests.football-data.org/5527.png"
-      },
-      "score": {
-        "winner": "HOME_TEAM",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 3,
-          "away": 2
-        },
-        "halfTime": {
-          "home": 1,
-          "away": 0
-        }
-      },
-      "priority": 380,
-      "lastUpdated": "2026-12-22T20:44:36Z"
-    },
-    {
-      "id": 567385,
-      "competition": {
-        "id": 2017,
-        "code": "PPL",
-        "name": "Primeira Liga",
-        "emblem": "https://crests.football-data.org/PPL.png"
-      },
-      "utcDate": "2026-12-22T20:45:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "injuryTime": null,
-      "stage": "REGULAR_SEASON",
-      "matchday": 15,
-      "home": {
-        "id": 498,
-        "name": "Sporting Clube de Portugal",
-        "shortName": "Sporting CP",
-        "tla": "SPO",
-        "crest": "https://crests.football-data.org/498.png"
-      },
-      "away": {
-        "id": 582,
-        "name": "GD Estoril Praia",
-        "shortName": "Estoril Praia",
-        "tla": "EST",
-        "crest": "https://crests.football-data.org/582.png"
-      },
-      "score": {
-        "winner": "HOME_TEAM",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 3,
-          "away": 1
-        },
-        "halfTime": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "priority": 380,
-      "lastUpdated": "2026-12-22T23:00:36Z"
+      "lastUpdated": "2026-12-23T01:32:01Z"
     }
   ]
 }
