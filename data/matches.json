@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:31:42.353054+00:00",
+  "updatedAt": "2026-12-30T07:07:08.883721+00:00",
   "source": "football-data.org",
   "rateLimit": {
     "remainingThisMinute": "9"
@@ -47,7 +47,7 @@
         }
       },
       "priority": 780,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560717,
@@ -90,7 +90,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560712,
@@ -133,7 +133,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560714,
@@ -176,7 +176,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:00Z"
     },
     {
       "id": 560718,
@@ -219,7 +219,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560730,
@@ -262,50 +262,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
-    },
-    {
-      "id": 560725,
-      "competition": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "injuryTime": null,
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "home": {
-        "id": 57,
-        "name": "Arsenal FC",
-        "shortName": "Arsenal",
-        "tla": "ARS",
-        "crest": "https://crests.football-data.org/57.png"
-      },
-      "away": {
-        "id": 349,
-        "name": "Ipswich Town FC",
-        "shortName": "Ipswich Town",
-        "tla": "IPS",
-        "crest": "https://crests.football-data.org/349.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560727,
@@ -348,7 +305,50 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
+    },
+    {
+      "id": 560725,
+      "competition": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "injuryTime": null,
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "shortName": "Ipswich Town",
+        "tla": "IPS",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "priority": 745,
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560728,
@@ -391,7 +391,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 560732,
@@ -434,7 +434,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     }
   ],
   "matches": [
@@ -479,7 +479,7 @@
         }
       },
       "priority": 780,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560717,
@@ -522,7 +522,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560712,
@@ -565,7 +565,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560714,
@@ -608,7 +608,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:00Z"
     },
     {
       "id": 560718,
@@ -651,7 +651,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560730,
@@ -694,50 +694,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
-    },
-    {
-      "id": 560725,
-      "competition": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "injuryTime": null,
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "home": {
-        "id": 57,
-        "name": "Arsenal FC",
-        "shortName": "Arsenal",
-        "tla": "ARS",
-        "crest": "https://crests.football-data.org/57.png"
-      },
-      "away": {
-        "id": 349,
-        "name": "Ipswich Town FC",
-        "shortName": "Ipswich Town",
-        "tla": "IPS",
-        "crest": "https://crests.football-data.org/349.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560727,
@@ -780,7 +737,50 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
+    },
+    {
+      "id": 560725,
+      "competition": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "injuryTime": null,
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "shortName": "Ipswich Town",
+        "tla": "IPS",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "priority": 745,
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560728,
@@ -823,7 +823,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 560732,
@@ -866,7 +866,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 560739,
@@ -909,7 +909,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 560737,
@@ -952,7 +952,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560740,
@@ -995,7 +995,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560733,
@@ -1038,7 +1038,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560734,
@@ -1081,7 +1081,7 @@
         }
       },
       "priority": 745,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 564807,
@@ -1124,7 +1124,7 @@
         }
       },
       "priority": 741,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 564805,
@@ -1167,7 +1167,7 @@
         }
       },
       "priority": 741,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 564798,
@@ -1210,7 +1210,7 @@
         }
       },
       "priority": 741,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558475,
@@ -1253,7 +1253,7 @@
         }
       },
       "priority": 739,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558476,
@@ -1296,7 +1296,7 @@
         }
       },
       "priority": 739,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558472,
@@ -1339,7 +1339,7 @@
         }
       },
       "priority": 739,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558477,
@@ -1382,7 +1382,7 @@
         }
       },
       "priority": 739,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558464,
@@ -1425,7 +1425,7 @@
         }
       },
       "priority": 739,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 558465,
@@ -1468,7 +1468,7 @@
         }
       },
       "priority": 739,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558467,
@@ -1511,7 +1511,7 @@
         }
       },
       "priority": 739,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558463,
@@ -1554,7 +1554,7 @@
         }
       },
       "priority": 739,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 559585,
@@ -1597,7 +1597,7 @@
         }
       },
       "priority": 735,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560721,
@@ -1640,7 +1640,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560715,
@@ -1683,7 +1683,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:00Z"
     },
     {
       "id": 560713,
@@ -1726,7 +1726,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560724,
@@ -1769,7 +1769,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:00Z"
     },
     {
       "id": 560723,
@@ -1812,7 +1812,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 560729,
@@ -1855,7 +1855,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 560726,
@@ -1898,7 +1898,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 560722,
@@ -1941,7 +1941,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 560735,
@@ -1984,7 +1984,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 560738,
@@ -2027,7 +2027,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 560736,
@@ -2070,7 +2070,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 560741,
@@ -2113,7 +2113,7 @@
         }
       },
       "priority": 710,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 564800,
@@ -2156,7 +2156,7 @@
         }
       },
       "priority": 706,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 564799,
@@ -2199,7 +2199,7 @@
         }
       },
       "priority": 706,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 564806,
@@ -2242,7 +2242,7 @@
         }
       },
       "priority": 706,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 564802,
@@ -2285,7 +2285,7 @@
         }
       },
       "priority": 706,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 564801,
@@ -2328,7 +2328,7 @@
         }
       },
       "priority": 706,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 564804,
@@ -2371,7 +2371,7 @@
         }
       },
       "priority": 706,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 564803,
@@ -2414,7 +2414,7 @@
         }
       },
       "priority": 706,
-      "lastUpdated": "2026-12-29T01:32:02Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558473,
@@ -2457,7 +2457,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558478,
@@ -2500,7 +2500,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558474,
@@ -2543,7 +2543,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558471,
@@ -2586,7 +2586,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558469,
@@ -2629,7 +2629,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558470,
@@ -2672,7 +2672,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558461,
@@ -2715,7 +2715,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 558462,
@@ -2758,7 +2758,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 558459,
@@ -2801,7 +2801,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558468,
@@ -2844,7 +2844,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558466,
@@ -2887,7 +2887,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 558460,
@@ -2930,7 +2930,7 @@
         }
       },
       "priority": 704,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 559587,
@@ -2973,7 +2973,7 @@
         }
       },
       "priority": 700,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 559589,
@@ -3016,7 +3016,7 @@
         }
       },
       "priority": 700,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 559590,
@@ -3059,7 +3059,7 @@
         }
       },
       "priority": 700,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 559592,
@@ -3102,7 +3102,7 @@
         }
       },
       "priority": 700,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 559588,
@@ -3145,7 +3145,7 @@
         }
       },
       "priority": 700,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 559586,
@@ -3188,7 +3188,7 @@
         }
       },
       "priority": 700,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 559591,
@@ -3231,7 +3231,7 @@
         }
       },
       "priority": 700,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 559593,
@@ -3274,7 +3274,7 @@
         }
       },
       "priority": 700,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 567400,
@@ -3317,7 +3317,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 567409,
@@ -3360,7 +3360,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 567396,
@@ -3403,7 +3403,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 567392,
@@ -3446,7 +3446,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-29T00:20:29Z"
+      "lastUpdated": "2026-12-30T01:32:01Z"
     },
     {
       "id": 567348,
@@ -3489,7 +3489,7 @@
         }
       },
       "priority": 680,
-      "lastUpdated": "2026-12-29T01:32:02Z"
+      "lastUpdated": "2026-12-30T00:20:25Z"
     },
     {
       "id": 562059,
